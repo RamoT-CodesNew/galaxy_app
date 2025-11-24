@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Solar System - <%= title %></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body style="<%= backgroundImage ? 'background-image:url(' + backgroundImage + ');' : '' %>">
+  <div class="overlay">
+    <header class="top-header">
+      <h1>Solar System</h1>
+      <nav class="main-nav">
+        <a href="/">Home</a>
+        <% planets.forEach(function(p) { %>
+          <a href="/planets/<%= p.id %>"><%= p.name %></a>
+        <% }) %>
+        <a href="/nasa">NASA POD</a>
+      </nav>
+    </header>
+    <main class="page-content">

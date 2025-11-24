@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #f5f5f5;
+}
+
+.overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+}
+
+.top-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.top-header h1 {
+  font-size: 1.4rem;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.main-nav a {
+  color: #f5f5f5;
+  text-decoration: none;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 0.85rem;
+}
+
+.main-nav a:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.page-content {
+  flex: 1;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(245, 245, 245, 0.8);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.home-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.home-box {
+  max-width: 420px;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.home-box h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.home-box p {
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.planet-section {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.planet-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.planet-details {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.planet-details li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.95rem;
+}
+
+.planet-details span {
+  font-weight: 600;
+}
+
+.planet-summary {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.nasa-section {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.nasa-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.nasa-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.25rem;
+}
+
+.nasa-date {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-bottom: 0.75rem;
+}
+
+.nasa-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.nasa-text {
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .page-content {
+    padding: 1.5rem 1rem 2.5rem;
+  }
+}

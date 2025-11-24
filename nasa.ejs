@@ -1,0 +1,18 @@
+<%- include('partial-header', { title: 'NASA POD', planets: planets, backgroundImage: backgroundImage }) %>
+
+<section class="nasa-section">
+  <h2>NASA Picture of the Day</h2>
+
+  <% if (pod) { %>
+    <h3><%= pod.title %></h3>
+    <p class="nasa-date"><%= pod.date %></p>
+    <% if (pod.media_type === 'image') { %>
+      <img class="nasa-image" src="<%= pod.url %>" alt="<%= pod.title %>">
+    <% } %>
+    <p class="nasa-text"><%= pod.explanation %></p>
+  <% } else { %>
+    <p>Could not load the picture of the day. Try again later.</p>
+  <% } %>
+</section>
+
+<%- include('partial-footer') %>

@@ -1,0 +1,15 @@
+<%- include('partial-header', { title: planet.name, planets: planets, backgroundImage: backgroundImage }) %>
+
+<section class="planet-section">
+  <h2><%= planet.name %></h2>
+  <ul class="planet-details">
+    <li>Order from Sun: <span><%= planet.order %></span></li>
+    <li>Type: <span><%= planet.type %></span></li>
+    <li>Length of year: <span><%= planet.yearLength %></span></li>
+    <li>Radius: <span><%= planet.radius %></span></li>
+    <li>Number of moons: <span><%= planet.moons %></span></li>
+  </ul>
+  <p class="planet-summary"><%= planet.summary %></p>
+</section>
+
+<%- include('partial-footer') %>
